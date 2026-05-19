@@ -1,0 +1,95 @@
+.page-background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background-color: #0a0a0a;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.page-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  justify-items: center;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  gap: 1.5rem;
+  background: transparent;
+}
+
+.profile-card-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 300px;
+  justify-self: center;
+  position: relative;
+  z-index: 2;
+}
+
+.page-layout .resume {
+  margin: 0;
+  grid-column: 2;
+  z-index: 1;
+}
+
+/* Smaller side cards */
+.profile-card-side .pc-card {
+  height: auto;
+  width: 100%;
+  max-width: 280px;
+  max-height: 420px;
+  min-height: 380px;
+}
+
+.profile-card-side.pc-card-wrapper {
+  width: 100%;
+  max-width: 280px;
+}
+
+.profile-card-side .pc-details {
+  top: 2.2em;
+}
+
+.profile-card-side .pc-details h3 {
+  font-size: 1.35rem;
+  line-height: 1.15;
+}
+
+.profile-card-side .pc-details p {
+  font-size: 0.8rem;
+  top: -6px;
+}
+
+@media (max-width: 1200px) {
+  .profile-card-col {
+    display: none;
+  }
+
+  .page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .page-layout .resume {
+    grid-column: 1;
+  }
+}
+
+@media print {
+  .screen-only,
+  .no-print {
+    display: none !important;
+  }
+
+  .page-layout {
+    display: block;
+    padding: 0;
+    background: transparent;
+    min-height: auto;
+  }
+}
