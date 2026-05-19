@@ -261,6 +261,21 @@ body {
   margin-top: 0;
 }
 
+.portfolio-block {
+  margin-bottom: 1.5rem;
+}
+
+.portfolio-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 0.15rem;
+}
+
+.portfolio-item .portfolio-link {
+  margin-bottom: 0.25rem;
+}
+
 .portfolio-link {
   font-size: 0.95rem;
   font-weight: 600;

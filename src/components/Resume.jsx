@@ -169,19 +169,33 @@ export default function Resume() {
               </ul>
             </section>
 
-            <section className="block side-block">
+            <section className="block side-block portfolio-block">
               <h2 className="section-title side">
                 <span>PORTFOLIO</span>
                 <span className="section-line" />
               </h2>
-              <p className="portfolio-link">
-                <a href="https://jatin-sa-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">
-                  jatin-sa-portfolio.vercel.app
-                </a>
-              </p>
-              <p className="portfolio-desc">
-                Personal site featuring full-stack projects, tech stack, and live demos.
-              </p>
+              <div className="portfolio-links">
+                <div className="portfolio-item">
+                  <p className="portfolio-link">
+                    <a href="https://jatin-sa-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">
+                      jatin-sa-portfolio.vercel.app
+                    </a>
+                  </p>
+                  <p className="portfolio-desc">
+                    Personal site featuring full-stack projects, tech stack, and live demos.
+                  </p>
+                </div>
+                <div className="portfolio-item">
+                  <p className="portfolio-link">
+                    <a href="https://resume-2026-zeta.vercel.app/" target="_blank" rel="noopener noreferrer">
+                      resume-2026-zeta.vercel.app
+                    </a>
+                  </p>
+                  <p className="portfolio-desc">
+                    Live interactive resume with projects, skills, and PDF download.
+                  </p>
+                </div>
+              </div>
             </section>
 
             <section className="block side-block">
